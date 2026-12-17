@@ -3,28 +3,24 @@
 
 ## Description
 
-The Python Project Management CLI Tool is a command-line application built with Python. It helps users manage projects and tasks efficiently.
-
-The application uses Object-Oriented Programming (OOP), JSON file storage, and command-line arguments.
+A Python command-line application for managing users, projects, and tasks. It uses Object-Oriented Programming (OOP), JSON file storage, and command-line arguments.
 
 ## Features
 
-- Create and register users.
-- Display all registered users.
-- Create projects and assign them to users.
-- Display all projects.
+- Create and list users.
+- Create and list projects.
+- Assign projects to users.
 - Search projects by user ID.
-- Create tasks within projects.
-- Display tasks.
+- Create and list tasks.
 - Assign multiple contributors to tasks.
 - Mark tasks as completed.
-- Store application data in a JSON file.
-- Load saved data when the application runs.
+- Save and load application data using JSON.
+- Display formatted CLI tables using Rich.
 
 ## Technologies Used
 
 - Python 3.10+
-- Object-Oriented Programming (OOP)
+- Object-Oriented Programming
 - argparse
 - JSON
 - Rich
@@ -36,47 +32,37 @@ The application uses Object-Oriented Programming (OOP), JSON file storage, and c
 
 ```text
 project-management-cli/
-│
 ├── data/
 │   └── database.json
-│
 ├── models/
 │   ├── __init__.py
 │   ├── user.py
 │   ├── project.py
 │   └── task.py
-│
 ├── utils/
 │   ├── __init__.py
 │   └── storage.py
-│
 ├── tests/
 │   ├── test_user.py
 │   ├── test_project.py
 │   ├── test_task.py
 │   └── test_storage.py
-│
 ├── main.py
 ├── Pipfile
 ├── Pipfile.lock
 └── README.md
 ```
 
-## Installation and Setup
+## Installation
 
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Navigate into the project directory
+Clone the repository:
 
 ```bash
-cd project-management-cli
+git clone https://github.com/peaceketer55-ship-it/python-project-management-cli.git
+cd python-project-management-cli
 ```
 
-### 3. Install dependencies
+Install dependencies:
 
 ```bash
 pipenv install
@@ -85,9 +71,7 @@ pipenv install --dev pytest
 
 ## Running the Application
 
-All commands should be executed from the project root directory.
-
-### Display available commands
+Display available commands:
 
 ```bash
 PYTHONPATH=. pipenv run python main.py --help
@@ -121,7 +105,7 @@ List projects:
 PYTHONPATH=. pipenv run python main.py list-projects
 ```
 
-Search projects by user:
+Search projects:
 
 ```bash
 PYTHONPATH=. pipenv run python main.py search-projects --user-id 1
@@ -141,67 +125,39 @@ List tasks:
 PYTHONPATH=. pipenv run python main.py list-tasks
 ```
 
-Mark a task as completed:
+Complete a task:
 
 ```bash
 PYTHONPATH=. pipenv run python main.py complete-task --task-id 1
 ```
 
-### Task Contributors
-
-Add a contributor to a task:
+Add a contributor:
 
 ```bash
 PYTHONPATH=. pipenv run python main.py add-contributor --task-id 1 --user-id 1
 ```
 
-Add another contributor:
-
-```bash
-PYTHONPATH=. pipenv run python main.py add-contributor --task-id 1 --user-id 2
-```
-
 ## Running Tests
-
-Run all automated tests:
 
 ```bash
 PYTHONPATH=. pipenv run pytest -v
 ```
 
-The project currently has 20 passing tests.
+The project currently has 20 passing automated tests.
 
 ## Data Persistence
 
-Application data is stored in:
+Application data is stored locally in `data/database.json`.
 
-```text
-data/database.json
-```
-
-The application uses JSON to save and retrieve users, projects, and tasks.
-
-This allows application data to remain available between program executions.
-
-## Error Handling
-
-The application handles common errors, including:
-
-- Invalid user IDs.
-- Invalid project IDs.
-- Invalid task IDs.
-- Invalid JSON data.
-- File storage errors.
-- Duplicate user emails.
+The application uses JSON to save and retrieve users, projects, and tasks between executions.
 
 ## Future Improvements
 
 - Add user authentication.
-- Add project deletion.
-- Add task deletion.
-- Add task due dates and priorities.
-- Add a graphical user interface.
+- Add project and task deletion.
+- Add task priorities and due dates.
 - Integrate a relational database.
+- Add a graphical user interface.
 
 ## Author
 
