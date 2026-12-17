@@ -1,0 +1,21 @@
+{
+    "_meta": {
+        "hash": {
+            "sha256": "ca22b5342deab60a0a64bf793300555e1c3ec9bda11fd6c8a340712208f257bc"
+        },
+        "pipfile-spec": 6,
+        "requires": {
+            "python_full_version": "3.10.22",
+            "python_version": "3.10"
+        },
+        "sources": [
+            {
+                "name": "pypi",
+                "url": "https://pypi.org/simple",
+                "verify_ssl": true
+            }
+        ]
+    },
+    "default": {},
+    "develop": {}
+}
